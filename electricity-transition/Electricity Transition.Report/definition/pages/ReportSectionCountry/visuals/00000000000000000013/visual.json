@@ -10,10 +10,10 @@
     "tabOrder": 19000
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -28,72 +28,11 @@
               },
               "queryRef": "Period.Year",
               "active": true
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Electricity"
-                    }
-                  },
-                  "Property": "Renewable share"
-                }
-              },
-              "queryRef": "Electricity.Renewable share"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Electricity"
-                    }
-                  },
-                  "Property": "Generation"
-                }
-              },
-              "queryRef": "Electricity.Generation"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Electricity"
-                    }
-                  },
-                  "Property": "Renewables"
-                }
-              },
-              "queryRef": "Electricity.Renewables"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Electricity"
-                    }
-                  },
-                  "Property": "Fossil generation"
-                }
-              },
-              "queryRef": "Electricity.Fossil generation"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Electricity"
-                    }
-                  },
-                  "Property": "Wind and solar"
-                }
-              },
-              "queryRef": "Electricity.Wind and solar"
-            },
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -106,6 +45,23 @@
                 }
               },
               "queryRef": "Electricity.Carbon intensity"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Electricity"
+                    }
+                  },
+                  "Property": "Generation"
+                }
+              },
+              "queryRef": "Electricity.Generation"
             }
           ]
         }
@@ -123,16 +79,56 @@
                 "Property": "Year"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
     },
     "objects": {
-      "total": [
+      "dataPoint": [
         {
           "properties": {
-            "totals": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#087C71'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Electricity.Carbon intensity"
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -142,70 +138,13 @@
           }
         }
       ],
-      "columnHeaders": [
+      "valueAxis": [
         {
           "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#123633'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "values": [
-        {
-          "properties": {
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F3F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
+                  "Value": "false"
                 }
               }
             }
@@ -227,7 +166,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual figures'"
+                  "Value": "'Carbon intensity of generation (gCO2e/kWh)'"
                 }
               }
             },
@@ -320,7 +259,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual figures'"
+                  "Value": "'Carbon intensity of generation (gCO2e/kWh)'"
                 }
               }
             }

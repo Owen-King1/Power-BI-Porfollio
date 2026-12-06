@@ -10,3 +10,10 @@ Two source-controlled Power BI Desktop projects built with public data. Each rep
 Open either `.pbip` file in Power BI Desktop and refresh to load its embedded data snapshot. The project READMEs list the source links, report interactions and reconciliation values.
 
 Both projects use PBIR for report definition and TMDL for the semantic model. Data stays inside the reproducible project source, and report filters and parameters work offline after import.
+
+## 2024 findings
+
+- Renewables accounted for **32.2%** of weighted electricity generation across the covered economies. **126 of 192** reporting economies were below the report's initial **50%** benchmark.
+- Estimated internet use was **72.7%** of the population covered by the available observations. **83 of 182** reporting economies were below the initial **80%** benchmark.
+
+The two benchmarks are adjustable report parameters. Each project documents its observation coverage, weighting and exclusions.

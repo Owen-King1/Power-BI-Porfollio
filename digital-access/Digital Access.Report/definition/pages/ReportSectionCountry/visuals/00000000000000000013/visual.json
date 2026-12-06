@@ -10,10 +10,10 @@
     "tabOrder": 19000
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -28,20 +28,11 @@
               },
               "queryRef": "Period.Year",
               "active": true
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Connectivity"
-                    }
-                  },
-                  "Property": "Internet use"
-                }
-              },
-              "queryRef": "Connectivity.Internet use"
-            },
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -54,7 +45,11 @@
                 }
               },
               "queryRef": "Connectivity.Estimated internet users"
-            },
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -67,32 +62,6 @@
                 }
               },
               "queryRef": "Connectivity.Observed population"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Connectivity"
-                    }
-                  },
-                  "Property": "Mobile subscriptions"
-                }
-              },
-              "queryRef": "Connectivity.Mobile subscriptions"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Connectivity"
-                    }
-                  },
-                  "Property": "Fixed broadband subscriptions"
-                }
-              },
-              "queryRef": "Connectivity.Fixed broadband subscriptions"
             }
           ]
         }
@@ -110,16 +79,56 @@
                 "Property": "Year"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
     },
     "objects": {
-      "total": [
+      "dataPoint": [
         {
           "properties": {
-            "totals": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#3E52AD'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Connectivity.Estimated internet users"
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -129,70 +138,13 @@
           }
         }
       ],
-      "columnHeaders": [
+      "valueAxis": [
         {
           "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#222B55'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "values": [
-        {
-          "properties": {
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F3F6FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
+                  "Value": "false"
                 }
               }
             }
@@ -214,7 +166,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual figures'"
+                  "Value": "'Estimated people using the internet'"
                 }
               }
             },
@@ -307,7 +259,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual figures'"
+                  "Value": "'Estimated people using the internet'"
                 }
               }
             }
