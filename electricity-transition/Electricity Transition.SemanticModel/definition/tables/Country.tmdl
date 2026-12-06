@@ -1,0 +1,62 @@
+table 'Country'
+
+	column 'Code'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Code
+
+	column 'Country'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Country
+
+	column 'Region'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'Income group'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Income group
+
+	partition 'Country' = m
+		mode: import
+		source =
+			let
+			    Payload = Text.Combine({
+			        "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"
+			    }),
+			    Source = Csv.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"Code", type text}, {"Country", type text}, {"Region", type text}, {"Income group", type text}}, "en-US")
+			in
+			    Typed

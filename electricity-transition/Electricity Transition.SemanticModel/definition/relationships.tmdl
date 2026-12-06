@@ -1,0 +1,7 @@
+relationship 6a1a9452-5b0b-4ca3-8d6c-8baec18ad17a
+	fromColumn: Electricity.Code
+	toColumn: Country.Code
+
+relationship 461d079b-374f-4f3a-8cae-575956cd6868
+	fromColumn: Electricity.Year
+	toColumn: Period.Year
