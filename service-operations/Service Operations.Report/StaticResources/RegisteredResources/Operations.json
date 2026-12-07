@@ -1,0 +1,19 @@
+{
+  "name": "Service Operations",
+  "dataColors": [
+    "#087E85",
+    "#305F9A",
+    "#D47638",
+    "#8163A7",
+    "#459672",
+    "#C75263",
+    "#5C7893",
+    "#BB9A45"
+  ],
+  "good": "#087E85",
+  "neutral": "#D47638",
+  "bad": "#C75263",
+  "foreground": "#16324C",
+  "background": "#FFFFFF",
+  "tableAccent": "#087E85"
+}

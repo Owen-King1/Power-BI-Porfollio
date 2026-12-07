@@ -1,0 +1,530 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Requests\",\"Weather\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.146.705.0 (25.08)+b71502aff0a01340c88f384884ef42771068f115"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-GB",
+    "cultures": [
+      {
+        "name": "en-GB",
+        "linguisticMetadata": {
+          "content": {
+            "Language": "en-US",
+            "Version": "1.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "ada27592c9578e9072b4",
+        "fromColumn": "Request Date",
+        "fromTable": "Requests",
+        "toColumn": "Date",
+        "toTable": "Calendar"
+      },
+      {
+        "name": "a0bba638124664064545",
+        "fromColumn": "Weather Date",
+        "fromTable": "Weather",
+        "toColumn": "Date",
+        "toTable": "Calendar"
+      }
+    ],
+    "sourceQueryCulture": "en-GB",
+    "tables": [
+      {
+        "name": "Requests",
+        "columns": [
+          {
+            "name": "Request ID",
+            "dataType": "int64",
+            "lineageTag": "fa06462d-66e5-4a4a-a76a-6e9a744f8372",
+            "sourceColumn": "Request ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Request Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "lineageTag": "a8933045-7d2e-466b-b163-090887d47a5e",
+            "sourceColumn": "Request Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Created At",
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy HH:mm",
+            "lineageTag": "13f32e17-7250-4ce3-a5dc-5f91cc7fda6a",
+            "sourceColumn": "Created At",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Closed At",
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy HH:mm",
+            "lineageTag": "667f34c6-02d0-4648-bb29-39579f341486",
+            "sourceColumn": "Closed At",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Borough",
+            "dataType": "string",
+            "lineageTag": "4cb378c0-e121-4342-b43b-2e8a553191a6",
+            "sourceColumn": "Borough",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Agency",
+            "dataType": "string",
+            "lineageTag": "7301cf15-4862-42f2-9668-3ebb4d63f0ae",
+            "sourceColumn": "Agency",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Problem Type",
+            "dataType": "string",
+            "lineageTag": "8669524c-828a-481e-b3d4-bfd2d5b964f2",
+            "sourceColumn": "Problem Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Problem Detail",
+            "dataType": "string",
+            "lineageTag": "38e68999-402f-4457-8cbf-f19888af6fd0",
+            "sourceColumn": "Problem Detail",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "lineageTag": "f7d0b636-581f-4673-b0ff-6aab6b961b14",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Closed Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "3dbb66eb-bf07-48b9-83ab-5774cb82074b",
+            "sourceColumn": "Closed Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Open Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "8d240187-59b5-42ed-a2cf-55a1fc9c034c",
+            "sourceColumn": "Open Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Missing Closed Date Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "813e42b7-7bb2-486b-b887-beb325665915",
+            "sourceColumn": "Missing Closed Date Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Resolution Hours",
+            "dataType": "double",
+            "lineageTag": "426305b6-0373-4605-b223-5cc8c95c00d2",
+            "sourceColumn": "Resolution Hours",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Within 7 Days Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "3c00fadf-b304-46f2-bb03-fec1ebe1ed42",
+            "sourceColumn": "Within 7 Days Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Open Age Days",
+            "dataType": "double",
+            "lineageTag": "c0635125-b45b-4ec9-b78f-3a831f78b2f1",
+            "sourceColumn": "Open Age Days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Open Over 7 Days Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "da4d95a1-3116-4c6f-b36d-c9d16281ae77",
+            "sourceColumn": "Open Over 7 Days Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Extracted As Of",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "isHidden": true,
+            "lineageTag": "acbb0769-6f73-429e-890e-683413487b0f",
+            "sourceColumn": "Extracted As Of",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Request ID (Text)",
+            "dataType": "string",
+            "lineageTag": "ff95ba09-b206-454f-8a56-dac12250630f",
+            "sourceColumn": "Request ID (Text)",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Open Age Band",
+            "dataType": "string",
+            "lineageTag": "effcbf77-b2c3-49dd-9d38-1e1796a715dc",
+            "sourceColumn": "Open Age Band",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b4da23fb-9815-4af1-879a-05815fe7d7a6",
+        "measures": [
+          {
+            "name": "Requests",
+            "expression": "COUNTROWS(Requests)",
+            "formatString": "#,0",
+            "lineageTag": "58092a6a-b2ca-453d-bd9c-108b461d6327"
+          },
+          {
+            "name": "Closed Requests",
+            "expression": "SUM(Requests[Closed Flag])",
+            "formatString": "#,0",
+            "lineageTag": "a8bbbfc6-c973-44c6-ac53-303e3b1e804e"
+          },
+          {
+            "name": "Open Backlog",
+            "expression": "SUM(Requests[Open Flag])",
+            "formatString": "#,0",
+            "lineageTag": "42a82118-55fe-42bb-bdaa-a90a76d3f8e1"
+          },
+          {
+            "name": "Open Request",
+            "expression": "IF(SUM(Requests[Open Flag]) > 0, 1)",
+            "formatString": "#,0",
+            "lineageTag": "b6b6e2d3-2b75-4ae9-8a9c-7ed87d7b56f6"
+          },
+          {
+            "name": "Closure Rate",
+            "description": "Share of requests in the selected intake cohort flagged closed at the extract.",
+            "expression": "DIVIDE([Closed Requests], [Requests])",
+            "formatString": "0.0%",
+            "lineageTag": "4b0f2856-1758-4a2d-a791-ce163b543aca"
+          },
+          {
+            "name": "Closed With Valid Timing",
+            "expression": "COUNTROWS(FILTER(Requests, Requests[Closed Flag] = 1 && NOT ISBLANK(Requests[Resolution Hours]) && Requests[Resolution Hours] >= 0))",
+            "formatString": "#,0",
+            "lineageTag": "d271d7db-ed0e-40db-b8f6-77390bd30fab"
+          },
+          {
+            "name": "Closed Within 7 Days",
+            "expression": "CALCULATE([Closed With Valid Timing], Requests[Within 7 Days Flag] = 1)",
+            "formatString": "#,0",
+            "lineageTag": "df181ec4-6631-49b3-86bb-9157388d27dd"
+          },
+          {
+            "name": "Within 7 Days",
+            "description": "Share of closed requests with valid resolution time that were flagged as closed within 7 days.",
+            "expression": "DIVIDE([Closed Within 7 Days], [Closed With Valid Timing])",
+            "formatString": "0.0%",
+            "lineageTag": "983e665b-e69d-4a88-8d91-e4c3a121ef0a"
+          },
+          {
+            "name": "Median Resolution Days",
+            "expression": "DIVIDE(MEDIANX(FILTER(Requests, Requests[Closed Flag] = 1 && NOT ISBLANK(Requests[Resolution Hours]) && Requests[Resolution Hours] >= 0), Requests[Resolution Hours]), 24)",
+            "formatString": "0.0 \"d\"",
+            "lineageTag": "f9056253-653d-47c8-b3ee-a8bffb6ae68d"
+          },
+          {
+            "name": "P90 Resolution Days",
+            "expression": "DIVIDE(PERCENTILEX.INC(FILTER(Requests, Requests[Closed Flag] = 1 && NOT ISBLANK(Requests[Resolution Hours]) && Requests[Resolution Hours] >= 0), Requests[Resolution Hours], 0.9), 24)",
+            "formatString": "0.0 \"d\"",
+            "lineageTag": "dd4e2a3f-5297-45e4-830f-59534586396e"
+          },
+          {
+            "name": "Open Over 7 Days",
+            "expression": "SUM(Requests[Open Over 7 Days Flag])",
+            "formatString": "#,0",
+            "lineageTag": "03f5d8b8-be1d-48da-bd6c-9bcd9a593534"
+          },
+          {
+            "name": "Aged Share",
+            "expression": "DIVIDE([Open Over 7 Days], [Open Backlog])",
+            "formatString": "0.0%",
+            "lineageTag": "a1d96aba-de97-4e11-982f-2c874a372a9f"
+          },
+          {
+            "name": "Median Open Age",
+            "expression": "MEDIANX(FILTER(Requests, Requests[Open Flag] = 1 && NOT ISBLANK(Requests[Open Age Days])), Requests[Open Age Days])",
+            "formatString": "0.0 \"d\"",
+            "lineageTag": "f5249c96-d695-49ea-b343-25e44e469787"
+          },
+          {
+            "name": "Missing Closed Dates",
+            "expression": "SUM(Requests[Missing Closed Date Flag])",
+            "formatString": "#,0",
+            "lineageTag": "6b64796d-c09b-41fd-aaa9-242395036090"
+          },
+          {
+            "name": "Snapshot Date",
+            "expression": "CALCULATE(MAX(Requests[Extracted As Of]), REMOVEFILTERS())",
+            "formatString": "dd MMM yyyy",
+            "lineageTag": "9ed1d121-2076-4373-820b-aa7cdef59755"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Requests",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/Owen-King1/service-operations-intelligence/main/data/processed/service_requests.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"request_id\", Int64.Type}, {\"request_date\", type date}, {\"created_at\", type datetime}, {\"closed_at\", type datetime}, {\"borough\", type text}, {\"agency\", type text}, {\"problem_type\", type text}, {\"problem_detail\", type text}, {\"status\", type text}, {\"closed_flag\", Int64.Type}, {\"open_flag\", Int64.Type}, {\"closed_date_missing_flag\", Int64.Type}, {\"resolution_hours\", type number}, {\"within_7d_flag\", Int64.Type}, {\"open_age_days\", type number}, {\"open_over_7d_flag\", Int64.Type}, {\"extracted_as_of\", type date}}, \"en-US\"),",
+                "    Renamed = Table.RenameColumns(Typed, {{\"request_id\", \"Request ID\"}, {\"request_date\", \"Request Date\"}, {\"created_at\", \"Created At\"}, {\"closed_at\", \"Closed At\"}, {\"borough\", \"Borough\"}, {\"agency\", \"Agency\"}, {\"problem_type\", \"Problem Type\"}, {\"problem_detail\", \"Problem Detail\"}, {\"status\", \"Status\"}, {\"closed_flag\", \"Closed Flag\"}, {\"open_flag\", \"Open Flag\"}, {\"closed_date_missing_flag\", \"Missing Closed Date Flag\"}, {\"resolution_hours\", \"Resolution Hours\"}, {\"within_7d_flag\", \"Within 7 Days Flag\"}, {\"open_age_days\", \"Open Age Days\"}, {\"open_over_7d_flag\", \"Open Over 7 Days Flag\"}, {\"extracted_as_of\", \"Extracted As Of\"}}),",
+                "    WithId = Table.AddColumn(Renamed, \"Request ID (Text)\", each Text.From([Request ID], \"en-US\"), type text),",
+                "    Final = Table.AddColumn(WithId, \"Open Age Band\", each let age = [Open Age Days] in if [Open Flag] <> 1 then null else if age = null then \"Unknown\" else if age <= 7 then \"0–7 days\" else if age <= 30 then \"8–30 days\" else if age <= 60 then \"31–60 days\" else \"61+ days\", type text)",
+                "in",
+                "    Final"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Weather",
+        "columns": [
+          {
+            "name": "Weather Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "lineageTag": "7e1d45e2-6079-42c1-9f27-e650575b0ac2",
+            "sourceColumn": "Weather Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Precipitation mm",
+            "dataType": "double",
+            "lineageTag": "be062ade-b18e-42be-9dcf-e2b50434fa1a",
+            "sourceColumn": "Precipitation mm",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Maximum Temperature C",
+            "dataType": "double",
+            "lineageTag": "cfdf0298-2c63-49fa-a40a-50834dbb3128",
+            "sourceColumn": "Maximum Temperature C",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rainy Day Flag",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "8ca150b0-3c94-4711-8d2e-ceb4012d06dd",
+            "sourceColumn": "Rainy Day Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Weather Type",
+            "dataType": "string",
+            "lineageTag": "c3bbf1ce-fdc0-481a-8a98-e5738f9f336c",
+            "sourceColumn": "Weather Type",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "2a106e40-4c50-49a2-8db3-789bffd6e361",
+        "measures": [
+          {
+            "name": "Weather Days",
+            "expression": "COUNTROWS(Weather)",
+            "formatString": "#,0",
+            "lineageTag": "37a83ddd-51cc-47db-a39e-f0c6c787b96c"
+          },
+          {
+            "name": "Rainy Days",
+            "expression": "CALCULATE([Weather Days], KEEPFILTERS(Weather[Rainy Day Flag] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "9713e248-b934-40f5-8bfe-81998dac4e87"
+          },
+          {
+            "name": "Total Precipitation",
+            "expression": "SUM(Weather[Precipitation mm])",
+            "formatString": "0.0 \"mm\"",
+            "lineageTag": "72cc8c68-5a64-4eef-9ca5-cc4a56f6c4ac"
+          },
+          {
+            "name": "Mean Daily Maximum",
+            "expression": "AVERAGE(Weather[Maximum Temperature C])",
+            "formatString": "0.0 \"°C\"",
+            "lineageTag": "fce7d7cb-8a86-4276-a537-5db9afabae3d"
+          },
+          {
+            "name": "Matched Requests",
+            "expression": "CALCULATE([Requests], TREATAS(VALUES(Weather[Weather Date]), Requests[Request Date]))",
+            "formatString": "#,0",
+            "lineageTag": "3fe9bdae-ff38-434b-991b-86e32dfc8f26"
+          },
+          {
+            "name": "Requests per Weather Day",
+            "expression": "DIVIDE(COALESCE([Matched Requests], 0), [Weather Days])",
+            "formatString": "0.0",
+            "lineageTag": "bee997c3-6911-481b-8cb2-96d1a9913643"
+          },
+          {
+            "name": "Requests per Rainy Day",
+            "expression": "CALCULATE([Requests per Weather Day], KEEPFILTERS(Weather[Rainy Day Flag] = 1))",
+            "formatString": "0.0",
+            "lineageTag": "42d29095-153a-418b-9108-c58a3dafdfd3"
+          },
+          {
+            "name": "Requests per Dry Day",
+            "expression": "CALCULATE([Requests per Weather Day], KEEPFILTERS(Weather[Rainy Day Flag] = 0))",
+            "formatString": "0.0",
+            "lineageTag": "fbb5e4e0-6612-4078-9e4c-f98510f46769"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Weather",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/Owen-King1/service-operations-intelligence/main/data/processed/weather_daily.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"weather_date\", type date}, {\"precipitation_mm\", type number}, {\"max_temperature_c\", type number}, {\"rainy_day_flag\", Int64.Type}}, \"en-US\"),",
+                "    Renamed = Table.RenameColumns(Typed, {{\"weather_date\", \"Weather Date\"}, {\"precipitation_mm\", \"Precipitation mm\"}, {\"max_temperature_c\", \"Maximum Temperature C\"}, {\"rainy_day_flag\", \"Rainy Day Flag\"}}),",
+                "    Final = Table.AddColumn(Renamed, \"Weather Type\", each if [Rainy Day Flag] = 1 then \"Rainy\" else if [Rainy Day Flag] = 0 then \"Dry\" else \"Unknown\", type text)",
+                "in",
+                "    Final"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Calendar",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "isKey": true,
+            "isNameInferred": false,
+            "lineageTag": "c9dc05c3-9383-494e-9696-ced7626b9c2a",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Week Starting",
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "isNameInferred": false,
+            "lineageTag": "440cef81-de9b-49ac-aa5d-f860ac3b4f06",
+            "sourceColumn": "[Week Starting]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Month Starting",
+            "dataType": "dateTime",
+            "formatString": "dd MMM yyyy",
+            "isNameInferred": false,
+            "lineageTag": "829d2023-6321-48cd-b8af-b894c0032879",
+            "sourceColumn": "[Month Starting]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Day of Week",
+            "dataType": "string",
+            "isNameInferred": false,
+            "lineageTag": "4da2edaa-9525-4674-9ac6-ce4c2d8996b5",
+            "sortByColumn": "Weekday Number",
+            "sourceColumn": "[Day of Week]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Weekday Number",
+            "dataType": "int64",
+            "isHidden": true,
+            "isNameInferred": false,
+            "lineageTag": "619bbdb1-8cef-43f7-9ff7-00f07b89d7de",
+            "sourceColumn": "[Weekday Number]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "153e24e8-7abb-42a8-a300-d0d3f0a61075",
+        "partitions": [
+          {
+            "name": "Calendar",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "VAR SourceDates = FILTER(UNION(SELECTCOLUMNS(Requests, \"Observed\", Requests[Request Date]), SELECTCOLUMNS(Weather, \"Observed\", Weather[Weather Date])), NOT ISBLANK([Observed]))",
+                "VAR StartDate = COALESCE(MINX(SourceDates, [Observed]), TODAY())",
+                "VAR EndDate = COALESCE(MAXX(SourceDates, [Observed]), StartDate)",
+                "RETURN ADDCOLUMNS(CALENDAR(StartDate, EndDate),",
+                "    \"Week Starting\", [Date] - WEEKDAY([Date], 2) + 1,",
+                "    \"Month Starting\", DATE(YEAR([Date]), MONTH([Date]), 1),",
+                "    \"Day of Week\", FORMAT([Date], \"dddd\", \"en-GB\"),",
+                "    \"Weekday Number\", WEEKDAY([Date], 2))"
+              ],
+              "type": "calculated"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

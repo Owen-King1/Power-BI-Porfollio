@@ -1,3 +1,8 @@
+# Power BI portfolio
+
+- **[NYC Service Operations](service-operations/)** — Which boroughs report the most street-light and signal problems, where do requests take longest to close, and which open requests have aged past seven days?
+- **[The Changing Grid](report/)** — Where did renewable growth coincide with falling fossil generation?
+
 # The Changing Grid
 
 ## Did renewable growth displace fossil electricity?
